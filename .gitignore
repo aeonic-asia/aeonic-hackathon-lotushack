@@ -17,6 +17,7 @@ cdk.out/
 
 # IDE
 .idea/
+*.iml
 .vscode/
 *.swp
 
