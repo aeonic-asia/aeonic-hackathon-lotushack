@@ -29,6 +29,10 @@ Thumbs.db
 dist/
 build/
 
+# AgentCore CLI state (agentcore configure/deploy): account, role and runtime ids, build cache
+.bedrock_agentcore.yaml
+.bedrock_agentcore/
+
 # bmad
 _bmad
 _bmad-output
